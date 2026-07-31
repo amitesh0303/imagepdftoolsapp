@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document sheet -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,26h24l16,16v40a4,4 0 0,1 -4,4H36a4,4 0 0,1 -4,-4V30a4,4 0 0,1 4,-4z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#FFB9C7E2"
+        android:pathData="M60,26l16,16H60z" />
+    <!-- Photo frame inside -->
+    <path
+        android:fillColor="#FF2F4B7C"
+        android:pathData="M40,52h28v26H40z" />
+    <!-- Mountains -->
+    <path
+        android:fillColor="#FF8AD1A8"
+        android:pathData="M42,76l9,-13 6,8 5,-6 8,11z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFF2C14E"
+        android:pathData="M62,58a4,4 0 1,0 0.01,0z" />
+</vector>
